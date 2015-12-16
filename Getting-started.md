@@ -16,6 +16,6 @@ public void onCreate() {
 
 Next steps:
 
-1. Setup Actions
-2. Setup Store
-3. Setup Views
+1. Setup [Actions](https://github.com/skimarxall/RxFlux/wiki/Actions)
+2. Setup [Store](https://github.com/skimarxall/RxFlux/wiki/Store)
+3. Setup [View](https://github.com/skimarxall/RxFlux/wiki/View)
