@@ -89,4 +89,6 @@ Avoid duplicated requests. When you add a Subscription into the SubscriptionMana
 
 Notice that this hasRxAction internally will check if the subscription exists and if it's still subscribed.
 
+***
+
 Next [Setup Store](https://github.com/skimarxall/RxFlux/wiki/Store).
