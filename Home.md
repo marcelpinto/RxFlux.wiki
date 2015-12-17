@@ -6,5 +6,9 @@ If you need more information to understand Flux pattern in Android [@lgvalle](ht
 
 This wiki is distributed in a step by step guide following the [example provided](https://github.com/skimarxall/RxFlux/tree/master/app/src/main/java/com/hardsoftstudio/rxflux/sample) in the repo. 
 
-Go to [Getting started](https://github.com/skimarxall/RxFlux/wiki/Getting-started)
+Keep in mind the architecture of Flux for a better understanding of the guide.
+
+![Flux architecture](https://raw.githubusercontent.com/lgvalle/lgvalle.github.io/master/public/images/flux-graph-complete.png)
+
+Let's statrt -> [Getting started](https://github.com/skimarxall/RxFlux/wiki/Getting-started)
 
