@@ -10,5 +10,5 @@ Keep in mind the architecture of Flux for a better understanding of the guide.
 
 ![Flux architecture](https://raw.githubusercontent.com/lgvalle/lgvalle.github.io/master/public/images/flux-graph-complete.png)
 
-Let's start -- [Getting started](https://github.com/skimarxall/RxFlux/wiki/Getting-started)
+[Let's start](https://github.com/skimarxall/RxFlux/wiki/Getting-started)
 
