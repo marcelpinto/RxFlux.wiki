@@ -1,5 +1,17 @@
 Main class responsible to connect each part based on the Android life-cycle. 
 
+### Flow
+
+1. RxFlux will ask the activity during its creation to register the desired Stores as we saw in [**onRxStoresRegister**](https://github.com/skimarxall/RxFlux/wiki/View)
+2. On activity resume RxFlux will register that activity to the dispatcher. 
+3. On activity pause RxFlux will unregister that activity from the dispatcher.
+4. When the last activity is destroyed RxFlux will call shutdown.
+
+Why register _**onResume**_ and unregister _**onPause**_? <br>
+
+This is the proper way to handle activity life-cycle, avoiding the view to get store changes and triggering any modification of the UI when is not in foreground. 
+A good practice is to check during _**onResume **_the state of the desired store and update the UI.
+
 ### Public Methods
 
 ```java
