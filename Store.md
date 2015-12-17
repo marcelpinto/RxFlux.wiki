@@ -52,3 +52,6 @@ Last step is to implement the public interface.
   }
 ```
 The view can request to the store all the time the desired data using this interface.
+
+***
+Next [Setup View](https://github.com/skimarxall/RxFlux/wiki/View)
