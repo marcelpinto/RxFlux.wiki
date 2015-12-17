@@ -91,4 +91,4 @@ Notice that this hasRxAction internally will check if the subscription exists an
 
 ***
 
-Next [Setup Store](https://github.com/skimarxall/RxFlux/wiki/Store).
+Next [Setup Store](https://github.com/skimarxall/RxFlux/wiki/Store)
