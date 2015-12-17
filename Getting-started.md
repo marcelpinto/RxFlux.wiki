@@ -5,7 +5,7 @@ dependencies {
 }
 ```
 
-Init RxFlux on your Application class, save the variable to use it later. (Recommended: use DI frameworks)
+Init RxFlux on your Application class, save the variable to use it later. _(Tip: use DI frameworks)_
 
 ```java
 public void onCreate() {
