@@ -19,4 +19,4 @@ Next steps:
 1. Setup [Actions](https://github.com/skimarxall/RxFlux/wiki/Actions).
 2. Setup [Store](https://github.com/skimarxall/RxFlux/wiki/Store).
 3. Setup [View](https://github.com/skimarxall/RxFlux/wiki/View).
-4. Using [RxFlux class](https://github.com/skimarxall/RxFlux/wiki/RxFlux).
+4. Using and understanding [RxFlux class](https://github.com/skimarxall/RxFlux/wiki/RxFlux).
