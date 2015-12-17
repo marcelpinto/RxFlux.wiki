@@ -10,7 +10,7 @@ Main class responsible to connect each part based on the Android life-cycle.
 Why register _**onResume**_ and unregister _**onPause**_? <br>
 
 This is the proper way to handle activity life-cycle, avoiding the view to get store changes and triggering any modification of the UI when is not in foreground. 
-A good practice is to check during _**onResume **_the state of the desired store and update the UI.
+A good practice is to check during _**onResume**_ the state of the desired store and update the UI.
 
 ### Public Methods
 
