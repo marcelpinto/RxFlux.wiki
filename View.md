@@ -68,3 +68,6 @@ Last two methods of RxViewDispatcher are used to register any other view that is
 RxFlux will manage the application life-cycle to register and unregister the views in the correct place avoiding any memory leak. Also will be responsible to clean up any subscription if the app is destroyed.
 
 For more information, take a look at RxFlux.class
+
+***
+Next [Using and understanding RxFlux class](https://github.com/skimarxall/RxFlux/wiki/RxFlux).
