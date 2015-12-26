@@ -51,3 +51,13 @@ The instance of the dispatcher, responsible to handle subscriptions and deliver 
   }
 ```
 The instance of the subscription manager in case you want to reuse for something else. Use this instance when creating a RxActionCreator. 
+
+## Logging
+
+With the new version 0.3.1 you can log what is happening in your flow.
+
+Set the log level you want using the static variable from RxFlux.LOG_LEVEL.
+
+```java
+RxFlux.LOG_LEVEL = BuildConfig.DEBUG ? LogLevel.FULL : LogLevel.NONE;
+```
