@@ -76,7 +76,7 @@ In case of error we will post an Error to the dispatcher, using the predefined m
 
 ## Extras:
 
-Avoid duplicated requests. When you add a Subscription into the SubscriptionManager this will remain there till it's unsubscribed. Use the hasRxAction(RxAction) method to check if we have an ongoing subscription.
+Avoid duplicated requests. When you add a Subscription into the SubscriptionManager, this subscription will remain there till it's unsubscribed. Use the hasRxAction(RxAction) method to check if we have an ongoing subscription.
 
 ```java
   @Override
