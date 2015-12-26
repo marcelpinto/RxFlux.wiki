@@ -1,7 +1,7 @@
 First add RxFlux to your build gradle file:
 ```
 dependencies {
-  compile 'com.hardsoftstudio:rxflux:0.2.1'
+  compile 'com.hardsoftstudio:rxflux:0.3.1'
 }
 ```
 
